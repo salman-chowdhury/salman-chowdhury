@@ -2,11 +2,16 @@
 
 **Graduate / junior software development · AI applications · data and automation**
 
-Australian citizen based in South East Queensland. Completing a **Master of Information Technology at The University of Queensland, expected December 2026**, with an earlier Master of Engineering (Research) from Deakin.
+Australian citizen based in South East Queensland. **Master of Information Technology, The University of Queensland (December 2026)**, with an earlier Master of Engineering (Research) from Deakin.
 
 I build software that turns operational problems into clear workflows, testable code and useful data. My recent projects use **Python, TypeScript, JavaScript and SQL**, with React/Next.js interfaces, automated checks and documented design decisions. Earlier engineering, research and university teaching experience informs how I investigate problems and explain technical work.
 
 [Portfolio and project walkthroughs](https://salman-chowdhury.github.io/portfolio/)
+
+## Try two decisions in your browser
+
+- **[Which orders will be late?](https://salman-chowdhury.github.io/portfolio/workshop/)** Change the printer delay from 60 to 90 minutes. See which pickup slips, then export both plans. My [Python and JavaScript comparison](https://github.com/salman-chowdhury/job-shop-scheduling-feasibility-lab/blob/main/tests/test_browser_parity.py) checks 5,460 operation timings across 364 synthetic schedules.
+- **[Can we promise Friday?](https://huggingface.co/spaces/salman-chowdhury/policy-check)** Inspect which policy is current and why a dispatch rule cannot promise a delivery date. Run nine checks using fictional policies and prewritten drafts. [Implementation](https://huggingface.co/spaces/salman-chowdhury/policy-check/blob/main/index.html)
 
 ## Selected projects
 
@@ -28,4 +33,4 @@ I build software that turns operational problems into clear workflows, testable 
 
 These repositories document personal projects and learning prototypes. In the seven-person UQ FloorSync team, I prototyped machine-data CRUD and reviewed schedule feasibility constraints. In separate UQ NLP coursework, I compared TF-IDF and dense embedding retrievers across 2,556 queries and evaluated generated answers with chrF2 and METEOR.
 
-**Open to graduate and junior opportunities across Brisbane, Logan, the Gold Coast and remote Australia**, including software development, data engineering and analysis, applied AI, and workflow automation. Also open to suitable part-time and contract work while completing study.
+**Open to graduate and junior opportunities across Brisbane, Logan, the Gold Coast and remote Australia**, including software development, data engineering and analysis, applied AI, and workflow automation. Also open to suitable part-time and contract work.
